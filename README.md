@@ -13,7 +13,14 @@
 
 ## About
 
-I build real-time web infrastructure on the BEAM. Creator and maintainer of the **[Arizona](https://github.com/arizona-framework/arizona)** web framework ([SpawnFest 2023](https://github.com/spawnfest/arizona) winner in the *usefulness* category) and the **[Roadrunner](https://github.com/arizona-framework/roadrunner)** HTTP/1.1, HTTP/2, HTTP/3 and WebSocket server that powers it. Active in the Erlang/OTP community.
+I make open source tools for Erlang and the BEAM:
+
+- **[Roadrunner](https://github.com/arizona-framework/roadrunner)**, an HTTP server
+- **[Arizona](https://github.com/arizona-framework/arizona)**, a web framework with pages that update live. Its first version won the *usefulness* category at [SpawnFest 2023](https://github.com/spawnfest/arizona)
+
+I'm working to get both to 1.0, stable and ready for production. New to Arizona? [Start here](https://arizona-framework.org/docs/getting-started/).
+
+**[Sponsor this work](https://github.com/sponsors/williamthome)**
 
 ## Featured projects
 
@@ -75,7 +82,9 @@ Always happy to collaborate on open-source, especially around real-time web, HTT
 
 ## Sponsors
 
-If my open-source work has helped you, you can support it via [GitHub Sponsors](https://github.com/sponsors/williamthome) or [Buy Me a Coffee](https://www.buymeacoffee.com/williamthome). Thank you.
+Roadrunner and Arizona still need a lot of work before 1.0: a stable API, guides, security and testing. I do it next to my paid work, and sponsors give me more time for it.
+
+You can help every month with [GitHub Sponsors](https://github.com/sponsors/williamthome), or once with [Buy Me a Coffee](https://www.buymeacoffee.com/williamthome). Does your company use one of them? Please think about a monthly sponsorship. Thank you!
 
 <p align="center">
   <a href="https://github.com/sponsors/williamthome">
